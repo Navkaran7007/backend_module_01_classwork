@@ -1,0 +1,27 @@
+{
+  "name": "module_1_",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/server.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Navkaran7007/backend_module_01_classwork.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Navkaran7007/backend_module_01_classwork/issues"
+  },
+  "homepage": "https://github.com/Navkaran7007/backend_module_01_classwork#readme"
+}
